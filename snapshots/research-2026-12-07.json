@@ -1,0 +1,931 @@
+{
+  "updatedAt": "2026-12-07",
+  "methodologyVersion": "1.2",
+  "windowDays": 90,
+  "aiTraffic": {
+    "monthly": [
+      {
+        "month": "2025-12",
+        "visits": 27,
+        "organicVisits": 77752,
+        "sites": 14,
+        "sharePct": 0.035,
+        "perSite": 1.9
+      },
+      {
+        "month": "2026-01",
+        "visits": 24,
+        "organicVisits": 176872,
+        "sites": 15,
+        "sharePct": 0.014,
+        "perSite": 1.6
+      },
+      {
+        "month": "2026-02",
+        "visits": 25,
+        "organicVisits": 58323,
+        "sites": 15,
+        "sharePct": 0.043,
+        "perSite": 1.7
+      },
+      {
+        "month": "2026-03",
+        "visits": 23,
+        "organicVisits": 62719,
+        "sites": 16,
+        "sharePct": 0.037,
+        "perSite": 1.4
+      },
+      {
+        "month": "2026-04",
+        "visits": 20,
+        "organicVisits": 55959,
+        "sites": 15,
+        "sharePct": 0.036,
+        "perSite": 1.3
+      },
+      {
+        "month": "2026-05",
+        "visits": 30,
+        "organicVisits": 58002,
+        "sites": 15,
+        "sharePct": 0.052,
+        "perSite": 2
+      },
+      {
+        "month": "2026-06",
+        "visits": 41,
+        "organicVisits": 51532,
+        "sites": 16,
+        "sharePct": 0.08,
+        "perSite": 2.6
+      },
+      {
+        "month": "2026-07",
+        "visits": 24,
+        "organicVisits": 51872,
+        "sites": 16,
+        "sharePct": 0.046,
+        "perSite": 1.5
+      },
+      {
+        "month": "2026-08",
+        "visits": 41,
+        "organicVisits": 48190,
+        "sites": 16,
+        "sharePct": 0.085,
+        "perSite": 2.6
+      },
+      {
+        "month": "2026-09",
+        "visits": 64,
+        "organicVisits": 61866,
+        "sites": 15,
+        "sharePct": 0.103,
+        "perSite": 4.3
+      },
+      {
+        "month": "2026-10",
+        "visits": 23,
+        "organicVisits": 52849,
+        "sites": 14,
+        "sharePct": 0.044,
+        "perSite": 1.6
+      },
+      {
+        "month": "2026-11",
+        "visits": 13,
+        "organicVisits": 46377,
+        "sites": 15,
+        "sharePct": 0.028,
+        "perSite": 0.9
+      }
+    ],
+    "last90": {
+      "aiVisits": 89,
+      "organicVisits": 129776,
+      "sharePct": 0.07
+    },
+    "engines": [
+      {
+        "name": "ChatGPT",
+        "visits": 55
+      },
+      {
+        "name": "Perplexity",
+        "visits": 23
+      },
+      {
+        "name": "Gemini",
+        "visits": 10
+      },
+      {
+        "name": "Другие",
+        "visits": 1
+      }
+    ],
+    "landings": {
+      "home": 9,
+      "inner": 53,
+      "blog": 7
+    },
+    "sites": 5
+  },
+  "enginesShare": [
+    {
+      "month": "2025-11",
+      "organic": 55258,
+      "google": 37496,
+      "googlePct": 67.9
+    },
+    {
+      "month": "2025-12",
+      "organic": 77752,
+      "google": 45863,
+      "googlePct": 59
+    },
+    {
+      "month": "2026-01",
+      "organic": 176872,
+      "google": 39952,
+      "googlePct": 22.6
+    },
+    {
+      "month": "2026-02",
+      "organic": 58323,
+      "google": 33932,
+      "googlePct": 58.2
+    },
+    {
+      "month": "2026-03",
+      "organic": 62719,
+      "google": 34990,
+      "googlePct": 55.8
+    },
+    {
+      "month": "2026-04",
+      "organic": 55959,
+      "google": 30965,
+      "googlePct": 55.3
+    },
+    {
+      "month": "2026-05",
+      "organic": 58002,
+      "google": 31764,
+      "googlePct": 54.8
+    },
+    {
+      "month": "2026-06",
+      "organic": 51532,
+      "google": 26166,
+      "googlePct": 50.8
+    },
+    {
+      "month": "2026-07",
+      "organic": 51872,
+      "google": 25188,
+      "googlePct": 48.6
+    },
+    {
+      "month": "2026-08",
+      "organic": 48190,
+      "google": 23785,
+      "googlePct": 49.4
+    },
+    {
+      "month": "2026-09",
+      "organic": 61866,
+      "google": 30038,
+      "googlePct": 48.6
+    },
+    {
+      "month": "2026-10",
+      "organic": 52849,
+      "google": 22848,
+      "googlePct": 43.2
+    },
+    {
+      "month": "2026-11",
+      "organic": 46377,
+      "google": 21330,
+      "googlePct": 46
+    }
+  ],
+  "ctrByPosition": {
+    "buckets": [
+      {
+        "label": "1–3",
+        "queries": 6814,
+        "shows": 38485,
+        "clicks": 6911,
+        "ctrPct": 17.96
+      },
+      {
+        "label": "4–10",
+        "queries": 35780,
+        "shows": 533007,
+        "clicks": 16253,
+        "ctrPct": 3.05
+      },
+      {
+        "label": "11–20",
+        "queries": 18778,
+        "shows": 287398,
+        "clicks": 7593,
+        "ctrPct": 2.64
+      },
+      {
+        "label": "21–30",
+        "queries": 3798,
+        "shows": 40180,
+        "clicks": 157,
+        "ctrPct": 0.39
+      }
+    ],
+    "totalQueries": 67937,
+    "zeroClicks": {
+      "showsPct": 52.3
+    },
+    "sites": 14
+  },
+  "googleIndex": {
+    "sample": "статьи блога private-seo.ru",
+    "totalPages": 251,
+    "checkedPages": 251,
+    "googleIndexed": 227,
+    "yandexIndexed": 171,
+    "states": [
+      {
+        "state": "Submitted and indexed",
+        "pages": 227
+      },
+      {
+        "state": "Crawled - currently not indexed",
+        "pages": 19
+      },
+      {
+        "state": "URL is unknown to Google",
+        "pages": 4
+      },
+      {
+        "state": "Discovered - currently not indexed",
+        "pages": 1
+      }
+    ]
+  },
+  "marketplaces": {
+    "engine": "yandex",
+    "snapshotDate": "2026-10-08",
+    "domains": [
+      "Ozon",
+      "Wildberries",
+      "Яндекс.Маркет",
+      "Avito",
+      "AliExpress",
+      "МегаМаркет",
+      "Lamoda",
+      "Юла"
+    ],
+    "niches": [
+      {
+        "label": "Климатическая техника (интернет-магазин)",
+        "type": "товары",
+        "queries": 30743,
+        "slotsPct": 8.3,
+        "queriesTop10Pct": 46.5,
+        "queriesTop3Pct": 25.4
+      },
+      {
+        "label": "Промышленные роботы (B2B)",
+        "type": "B2B",
+        "queries": 2818,
+        "slotsPct": 7.3,
+        "queriesTop10Pct": 38.4,
+        "queriesTop3Pct": 24.8
+      },
+      {
+        "label": "CAD-софт",
+        "type": "софт",
+        "queries": 312,
+        "slotsPct": 3.7,
+        "queriesTop10Pct": 29.8,
+        "queriesTop3Pct": 9.9
+      },
+      {
+        "label": "SMS-рассылки (B2B-сервис)",
+        "type": "B2B",
+        "queries": 576,
+        "slotsPct": 0.2,
+        "queriesTop10Pct": 2.1,
+        "queriesTop3Pct": 0.7
+      },
+      {
+        "label": "AI-тестирование (SaaS)",
+        "type": "SaaS",
+        "queries": 189,
+        "slotsPct": 0.1,
+        "queriesTop10Pct": 0.5,
+        "queriesTop3Pct": 0.5
+      },
+      {
+        "label": "Таск-трекер (SaaS)",
+        "type": "SaaS",
+        "queries": 151,
+        "slotsPct": 0,
+        "queriesTop10Pct": 0,
+        "queriesTop3Pct": 0
+      }
+    ],
+    "totals": {
+      "niches": 6,
+      "queries": 34789,
+      "slotsPct": 7.9,
+      "queriesTop10Pct": 44.5,
+      "queriesTop3Pct": 24.5
+    }
+  },
+  "organicConversion": {
+    "periodFrom": "2025-12-07",
+    "periodTo": "2026-12-06",
+    "metric": "target_visits",
+    "definition": "Визиты с хотя бы одной выбранной целью; не уникальные заявки. Поля leads сохранены для совместимости.",
+    "sites": 14,
+    "projectsCounted": 12,
+    "visits": 668782,
+    "leads": 4971,
+    "crPct": 0.74,
+    "per1000": 7.4,
+    "medianCrPct": 0.31,
+    "minCrPct": 0,
+    "maxCrPct": 3.34,
+    "q1CrPct": 0.05,
+    "q3CrPct": 2.03,
+    "byKind": [
+      {
+        "kind": "интернет-магазины",
+        "projects": 3,
+        "visits": 207979,
+        "leads": 3338,
+        "crPct": 1.6
+      },
+      {
+        "kind": "B2B и SaaS",
+        "projects": 5,
+        "visits": 40900,
+        "leads": 93,
+        "crPct": 0.23
+      }
+    ],
+    "monthly": [
+      {
+        "month": "2026-01",
+        "visits": 52572,
+        "leads": 307,
+        "crPct": 0.58
+      },
+      {
+        "month": "2026-02",
+        "visits": 57874,
+        "leads": 728,
+        "crPct": 1.26
+      },
+      {
+        "month": "2026-03",
+        "visits": 62254,
+        "leads": 495,
+        "crPct": 0.8
+      },
+      {
+        "month": "2026-04",
+        "visits": 55591,
+        "leads": 450,
+        "crPct": 0.81
+      },
+      {
+        "month": "2026-05",
+        "visits": 57639,
+        "leads": 414,
+        "crPct": 0.72
+      },
+      {
+        "month": "2026-06",
+        "visits": 51169,
+        "leads": 393,
+        "crPct": 0.77
+      },
+      {
+        "month": "2026-07",
+        "visits": 51318,
+        "leads": 346,
+        "crPct": 0.67
+      },
+      {
+        "month": "2026-08",
+        "visits": 47929,
+        "leads": 319,
+        "crPct": 0.67
+      },
+      {
+        "month": "2026-09",
+        "visits": 61423,
+        "leads": 278,
+        "crPct": 0.45
+      },
+      {
+        "month": "2026-10",
+        "visits": 52367,
+        "leads": 44,
+        "crPct": 0.08
+      },
+      {
+        "month": "2026-11",
+        "visits": 46014,
+        "leads": 76,
+        "crPct": 0.17
+      }
+    ],
+    "excludedMonths": [
+      {
+        "month": "2026-01",
+        "timesMedian": 11.4,
+        "crPct": 0.4
+      },
+      {
+        "month": "2026-09",
+        "timesMedian": 11,
+        "crPct": 0
+      },
+      {
+        "month": "2026-10",
+        "timesMedian": 10.6,
+        "crPct": 0
+      },
+      {
+        "month": "2026-11",
+        "timesMedian": 10.4,
+        "crPct": 0
+      }
+    ],
+    "engines": {
+      "yandex": {
+        "visits": 128703,
+        "leads": 93,
+        "crPct": 0.07
+      },
+      "google": {
+        "visits": 31332,
+        "leads": 72,
+        "crPct": 0.23
+      },
+      "medianRatio": 1.12,
+      "googleBetterProjects": 4,
+      "comparedProjects": 7
+    },
+    "pageTypes": {
+      "blog": {
+        "visits": 7921,
+        "leads": 5,
+        "crPct": 0.06
+      },
+      "commercial": {
+        "visits": 29637,
+        "leads": 73,
+        "crPct": 0.25
+      },
+      "medianRatioPct": 102,
+      "comparedProjects": 2
+    },
+    "devices": [
+      {
+        "name": "PC",
+        "visits": 85050,
+        "leads": 71,
+        "crPct": 0.08
+      },
+      {
+        "name": "Smartphones",
+        "visits": 62551,
+        "leads": 36,
+        "crPct": 0.06
+      },
+      {
+        "name": "Tablets",
+        "visits": 1276,
+        "leads": 2,
+        "crPct": 0.16
+      }
+    ]
+  },
+  "robotTraffic": {
+    "sites": 6,
+    "excludedStrict": 2,
+    "dateFrom": "2025-12-08",
+    "dateTo": "2026-12-06",
+    "recent": {
+      "weeks": 13,
+      "from": "2026-09-07",
+      "visits": 237450,
+      "robots": 15700,
+      "robotPct": 6.6,
+      "medianSitePct": 7.8,
+      "channels": [
+        {
+          "key": "direct",
+          "label": "Прямые заходы",
+          "visits": 66681,
+          "robots": 14049,
+          "robotPct": 21.1,
+          "medianSitePct": 16.1
+        },
+        {
+          "key": "organic",
+          "label": "Поиск",
+          "visits": 101939,
+          "robots": 1507,
+          "robotPct": 1.5,
+          "medianSitePct": 1.6
+        },
+        {
+          "key": "internal",
+          "label": "Внутренние переходы",
+          "visits": 68830,
+          "robots": 144,
+          "robotPct": 0.2,
+          "medianSitePct": 1.2
+        }
+      ]
+    },
+    "weekly": [
+      {
+        "week": "2025-12-08",
+        "robotPct": null,
+        "organic": null,
+        "ad": null,
+        "direct": null
+      },
+      {
+        "week": "2025-12-15",
+        "robotPct": null,
+        "organic": null,
+        "ad": null,
+        "direct": null
+      },
+      {
+        "week": "2025-12-22",
+        "robotPct": 0.9,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 2.8
+      },
+      {
+        "week": "2025-12-29",
+        "robotPct": 0.8,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 2.6
+      },
+      {
+        "week": "2026-01-05",
+        "robotPct": 23.5,
+        "organic": 0.4,
+        "ad": null,
+        "direct": 52.9
+      },
+      {
+        "week": "2026-01-12",
+        "robotPct": 2.3,
+        "organic": 0.6,
+        "ad": null,
+        "direct": 6.7
+      },
+      {
+        "week": "2026-01-19",
+        "robotPct": 1.3,
+        "organic": 0.5,
+        "ad": null,
+        "direct": 3.9
+      },
+      {
+        "week": "2026-01-26",
+        "robotPct": 5.4,
+        "organic": 0.6,
+        "ad": null,
+        "direct": 16.6
+      },
+      {
+        "week": "2026-02-02",
+        "robotPct": 5.3,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 16.7
+      },
+      {
+        "week": "2026-02-09",
+        "robotPct": 3.7,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 12
+      },
+      {
+        "week": "2026-02-16",
+        "robotPct": 6.4,
+        "organic": 0.5,
+        "ad": null,
+        "direct": 19.3
+      },
+      {
+        "week": "2026-02-23",
+        "robotPct": 4.9,
+        "organic": 0.4,
+        "ad": null,
+        "direct": 15.1
+      },
+      {
+        "week": "2026-03-02",
+        "robotPct": 6.5,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 18.6
+      },
+      {
+        "week": "2026-03-09",
+        "robotPct": 5.5,
+        "organic": 0.5,
+        "ad": null,
+        "direct": 15.4
+      },
+      {
+        "week": "2026-03-16",
+        "robotPct": 7.1,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 19.9
+      },
+      {
+        "week": "2026-03-23",
+        "robotPct": 5.1,
+        "organic": 0.3,
+        "ad": null,
+        "direct": 15
+      },
+      {
+        "week": "2026-03-30",
+        "robotPct": 6.3,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 17.4
+      },
+      {
+        "week": "2026-04-06",
+        "robotPct": 3.7,
+        "organic": 0.6,
+        "ad": null,
+        "direct": 10.7
+      },
+      {
+        "week": "2026-04-13",
+        "robotPct": 3,
+        "organic": 0.5,
+        "ad": null,
+        "direct": 8.8
+      },
+      {
+        "week": "2026-04-20",
+        "robotPct": 3.6,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 10.4
+      },
+      {
+        "week": "2026-04-27",
+        "robotPct": 3,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 9
+      },
+      {
+        "week": "2026-05-04",
+        "robotPct": 1.9,
+        "organic": 0.6,
+        "ad": null,
+        "direct": 5.5
+      },
+      {
+        "week": "2026-05-11",
+        "robotPct": 6.1,
+        "organic": 0.7,
+        "ad": null,
+        "direct": 17.3
+      },
+      {
+        "week": "2026-05-18",
+        "robotPct": 8.5,
+        "organic": 0.7,
+        "ad": null,
+        "direct": 24.3
+      },
+      {
+        "week": "2026-05-25",
+        "robotPct": 2.9,
+        "organic": 1.4,
+        "ad": null,
+        "direct": 7.9
+      },
+      {
+        "week": "2026-06-01",
+        "robotPct": 3.1,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 8.9
+      },
+      {
+        "week": "2026-06-08",
+        "robotPct": 2.4,
+        "organic": 1.4,
+        "ad": null,
+        "direct": 6.1
+      },
+      {
+        "week": "2026-06-15",
+        "robotPct": 1.5,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 3.9
+      },
+      {
+        "week": "2026-06-22",
+        "robotPct": 3,
+        "organic": 1,
+        "ad": null,
+        "direct": 8.7
+      },
+      {
+        "week": "2026-06-29",
+        "robotPct": 2.4,
+        "organic": 1,
+        "ad": null,
+        "direct": 6.4
+      },
+      {
+        "week": "2026-07-06",
+        "robotPct": 2.2,
+        "organic": 0.9,
+        "ad": null,
+        "direct": 5.9
+      },
+      {
+        "week": "2026-07-13",
+        "robotPct": 2.3,
+        "organic": 0.9,
+        "ad": null,
+        "direct": 6.3
+      },
+      {
+        "week": "2026-07-20",
+        "robotPct": 1.4,
+        "organic": 0.4,
+        "ad": null,
+        "direct": 4.2
+      },
+      {
+        "week": "2026-07-27",
+        "robotPct": 3.4,
+        "organic": 1.1,
+        "ad": null,
+        "direct": 9.3
+      },
+      {
+        "week": "2026-08-03",
+        "robotPct": 3.3,
+        "organic": 0.8,
+        "ad": null,
+        "direct": 9.2
+      },
+      {
+        "week": "2026-08-10",
+        "robotPct": 3.7,
+        "organic": 1.3,
+        "ad": null,
+        "direct": 11.2
+      },
+      {
+        "week": "2026-08-17",
+        "robotPct": 3.3,
+        "organic": 1.2,
+        "ad": null,
+        "direct": 8.8
+      },
+      {
+        "week": "2026-08-24",
+        "robotPct": 2.8,
+        "organic": 1.5,
+        "ad": null,
+        "direct": 8.2
+      },
+      {
+        "week": "2026-08-31",
+        "robotPct": 2.1,
+        "organic": 1,
+        "ad": null,
+        "direct": 6.5
+      },
+      {
+        "week": "2026-09-07",
+        "robotPct": 3.7,
+        "organic": 1.2,
+        "ad": null,
+        "direct": 12.6
+      },
+      {
+        "week": "2026-09-14",
+        "robotPct": 2.8,
+        "organic": 0.9,
+        "ad": null,
+        "direct": 9.8
+      },
+      {
+        "week": "2026-09-21",
+        "robotPct": 3.7,
+        "organic": 1.6,
+        "ad": null,
+        "direct": 11.7
+      },
+      {
+        "week": "2026-09-28",
+        "robotPct": 2.7,
+        "organic": 1.6,
+        "ad": null,
+        "direct": 7.9
+      },
+      {
+        "week": "2026-10-05",
+        "robotPct": 2.1,
+        "organic": 1.2,
+        "ad": null,
+        "direct": 6.2
+      },
+      {
+        "week": "2026-10-12",
+        "robotPct": 0.7,
+        "organic": 0.7,
+        "ad": null,
+        "direct": 1.6
+      },
+      {
+        "week": "2026-10-19",
+        "robotPct": 1.7,
+        "organic": 1.2,
+        "ad": null,
+        "direct": 4.4
+      },
+      {
+        "week": "2026-10-26",
+        "robotPct": 7.7,
+        "organic": 1.7,
+        "ad": null,
+        "direct": 22.7
+      },
+      {
+        "week": "2026-11-02",
+        "robotPct": 10,
+        "organic": 1,
+        "ad": null,
+        "direct": 32.2
+      },
+      {
+        "week": "2026-11-09",
+        "robotPct": 12.5,
+        "organic": 2,
+        "ad": null,
+        "direct": 34.7
+      },
+      {
+        "week": "2026-11-16",
+        "robotPct": 12.4,
+        "organic": 1.7,
+        "ad": null,
+        "direct": 34.5
+      },
+      {
+        "week": "2026-11-23",
+        "robotPct": 12.7,
+        "organic": 1.9,
+        "ad": null,
+        "direct": 34.6
+      },
+      {
+        "week": "2026-11-30",
+        "robotPct": 12.6,
+        "organic": 2.7,
+        "ad": null,
+        "direct": 34.9
+      }
+    ]
+  },
+  "staleBlocks": [
+    {
+      "block": "marketplaces",
+      "since": "2026-10-26"
+    }
+  ]
+}

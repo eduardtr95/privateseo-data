@@ -1,119 +1,119 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "methodologyVersion": "1.2",
   "windowDays": 90,
   "aiTraffic": {
     "monthly": [
       {
         "month": "2025-12",
-        "visits": 27,
+        "visits": 22,
         "organicVisits": 77752,
         "sites": 14,
-        "sharePct": 0.035,
-        "perSite": 1.9
+        "sharePct": 0.028,
+        "perSite": 1.6
       },
       {
         "month": "2026-01",
-        "visits": 24,
+        "visits": 35,
         "organicVisits": 176872,
         "sites": 15,
-        "sharePct": 0.014,
-        "perSite": 1.6
+        "sharePct": 0.02,
+        "perSite": 2.3
       },
       {
         "month": "2026-02",
-        "visits": 25,
+        "visits": 34,
         "organicVisits": 58323,
         "sites": 15,
-        "sharePct": 0.043,
-        "perSite": 1.7
+        "sharePct": 0.058,
+        "perSite": 2.3
       },
       {
         "month": "2026-03",
-        "visits": 23,
+        "visits": 31,
         "organicVisits": 62719,
         "sites": 16,
-        "sharePct": 0.037,
-        "perSite": 1.4
+        "sharePct": 0.049,
+        "perSite": 1.9
       },
       {
         "month": "2026-04",
-        "visits": 20,
+        "visits": 26,
         "organicVisits": 55959,
         "sites": 15,
-        "sharePct": 0.036,
-        "perSite": 1.3
+        "sharePct": 0.046,
+        "perSite": 1.7
       },
       {
         "month": "2026-05",
-        "visits": 30,
+        "visits": 40,
         "organicVisits": 58002,
         "sites": 15,
-        "sharePct": 0.052,
-        "perSite": 2
+        "sharePct": 0.069,
+        "perSite": 2.7
       },
       {
         "month": "2026-06",
-        "visits": 41,
+        "visits": 55,
         "organicVisits": 51532,
         "sites": 16,
-        "sharePct": 0.08,
-        "perSite": 2.6
+        "sharePct": 0.107,
+        "perSite": 3.4
       },
       {
         "month": "2026-07",
-        "visits": 24,
+        "visits": 36,
         "organicVisits": 51872,
         "sites": 16,
-        "sharePct": 0.046,
-        "perSite": 1.5
+        "sharePct": 0.069,
+        "perSite": 2.3
       },
       {
         "month": "2026-08",
-        "visits": 41,
+        "visits": 61,
         "organicVisits": 48190,
         "sites": 16,
-        "sharePct": 0.085,
-        "perSite": 2.6
+        "sharePct": 0.127,
+        "perSite": 3.8
       },
       {
         "month": "2026-09",
-        "visits": 64,
+        "visits": 84,
         "organicVisits": 61866,
         "sites": 15,
-        "sharePct": 0.103,
-        "perSite": 4.3
+        "sharePct": 0.136,
+        "perSite": 5.6
       },
       {
         "month": "2026-10",
-        "visits": 23,
+        "visits": 30,
         "organicVisits": 52849,
         "sites": 14,
-        "sharePct": 0.044,
-        "perSite": 1.6
+        "sharePct": 0.057,
+        "perSite": 2.1
       },
       {
         "month": "2026-11",
-        "visits": 13,
+        "visits": 15,
         "organicVisits": 46377,
         "sites": 15,
-        "sharePct": 0.028,
-        "perSite": 0.9
+        "sharePct": 0.032,
+        "perSite": 1
       }
     ],
     "last90": {
-      "aiVisits": 89,
-      "organicVisits": 129776,
+      "aiVisits": 112,
+      "organicVisits": 150393,
       "sharePct": 0.07
     },
     "engines": [
       {
         "name": "ChatGPT",
-        "visits": 55
+        "visits": 76
       },
       {
         "name": "Perplexity",
-        "visits": 23
+        "visits": 25
       },
       {
         "name": "Gemini",
@@ -125,18 +125,18 @@
       }
     ],
     "landings": {
-      "home": 9,
-      "inner": 53,
-      "blog": 7
+      "home": 21,
+      "inner": 73,
+      "blog": 18
     },
-    "sites": 5
+    "sites": 14
   },
   "enginesShare": [
     {
       "month": "2025-11",
-      "organic": 55258,
-      "google": 37496,
-      "googlePct": 67.9
+      "organic": 42632,
+      "google": 28790,
+      "googlePct": 67.5
     },
     {
       "month": "2025-12",
@@ -215,53 +215,53 @@
     "buckets": [
       {
         "label": "1–3",
-        "queries": 6814,
-        "shows": 38485,
-        "clicks": 6911,
-        "ctrPct": 17.96
+        "queries": 5243,
+        "shows": 33367,
+        "clicks": 5920,
+        "ctrPct": 17.74
       },
       {
         "label": "4–10",
-        "queries": 35780,
-        "shows": 533007,
-        "clicks": 16253,
-        "ctrPct": 3.05
+        "queries": 33187,
+        "shows": 462657,
+        "clicks": 12962,
+        "ctrPct": 2.8
       },
       {
         "label": "11–20",
-        "queries": 18778,
-        "shows": 287398,
-        "clicks": 7593,
+        "queries": 17920,
+        "shows": 323661,
+        "clicks": 8535,
         "ctrPct": 2.64
       },
       {
         "label": "21–30",
-        "queries": 3798,
-        "shows": 40180,
-        "clicks": 157,
-        "ctrPct": 0.39
+        "queries": 3591,
+        "shows": 42936,
+        "clicks": 231,
+        "ctrPct": 0.54
       }
     ],
-    "totalQueries": 67937,
+    "totalQueries": 62426,
     "zeroClicks": {
-      "showsPct": 52.3
+      "showsPct": 54.5
     },
-    "sites": 14
+    "sites": 13
   },
   "googleIndex": {
     "sample": "статьи блога private-seo.ru",
     "totalPages": 251,
     "checkedPages": 251,
-    "googleIndexed": 227,
+    "googleIndexed": 224,
     "yandexIndexed": 171,
     "states": [
       {
         "state": "Submitted and indexed",
-        "pages": 227
+        "pages": 224
       },
       {
         "state": "Crawled - currently not indexed",
-        "pages": 19
+        "pages": 22
       },
       {
         "state": "URL is unknown to Google",
@@ -345,35 +345,35 @@
     }
   },
   "organicConversion": {
-    "periodFrom": "2025-12-07",
-    "periodTo": "2026-12-06",
+    "periodFrom": "2025-12-13",
+    "periodTo": "2026-12-13",
     "metric": "target_visits",
     "definition": "Визиты с хотя бы одной выбранной целью; не уникальные заявки. Поля leads сохранены для совместимости.",
     "sites": 14,
     "projectsCounted": 12,
-    "visits": 668782,
-    "leads": 4971,
-    "crPct": 0.74,
-    "per1000": 7.4,
-    "medianCrPct": 0.31,
+    "visits": 668784,
+    "leads": 4841,
+    "crPct": 0.72,
+    "per1000": 7.2,
+    "medianCrPct": 0.33,
     "minCrPct": 0,
-    "maxCrPct": 3.34,
-    "q1CrPct": 0.05,
-    "q3CrPct": 2.03,
+    "maxCrPct": 3.31,
+    "q1CrPct": 0.06,
+    "q3CrPct": 2.06,
     "byKind": [
       {
         "kind": "интернет-магазины",
         "projects": 3,
-        "visits": 207979,
-        "leads": 3338,
-        "crPct": 1.6
+        "visits": 207384,
+        "leads": 3273,
+        "crPct": 1.58
       },
       {
         "kind": "B2B и SaaS",
         "projects": 5,
-        "visits": 40900,
-        "leads": 93,
-        "crPct": 0.23
+        "visits": 41318,
+        "leads": 102,
+        "crPct": 0.25
       }
     ],
     "monthly": [
@@ -447,7 +447,7 @@
     "excludedMonths": [
       {
         "month": "2026-01",
-        "timesMedian": 11.4,
+        "timesMedian": 11.7,
         "crPct": 0.4
       },
       {
@@ -468,457 +468,473 @@
     ],
     "engines": {
       "yandex": {
-        "visits": 128703,
-        "leads": 93,
-        "crPct": 0.07
+        "visits": 272885,
+        "leads": 696,
+        "crPct": 0.26
       },
       "google": {
-        "visits": 31332,
-        "leads": 72,
-        "crPct": 0.23
+        "visits": 303672,
+        "leads": 933,
+        "crPct": 0.31
       },
-      "medianRatio": 1.12,
+      "medianRatio": 0.74,
       "googleBetterProjects": 4,
-      "comparedProjects": 7
+      "comparedProjects": 9
     },
     "pageTypes": {
       "blog": {
-        "visits": 7921,
-        "leads": 5,
-        "crPct": 0.06
+        "visits": 23718,
+        "leads": 11,
+        "crPct": 0.05
       },
       "commercial": {
-        "visits": 29637,
-        "leads": 73,
-        "crPct": 0.25
+        "visits": 81742,
+        "leads": 140,
+        "crPct": 0.17
       },
-      "medianRatioPct": 102,
-      "comparedProjects": 2
+      "medianRatioPct": 17,
+      "comparedProjects": 5
     },
     "devices": [
       {
-        "name": "PC",
-        "visits": 85050,
-        "leads": 71,
-        "crPct": 0.08
+        "name": "Smartphones",
+        "visits": 375896,
+        "leads": 969,
+        "crPct": 0.26
       },
       {
-        "name": "Smartphones",
-        "visits": 62551,
-        "leads": 36,
-        "crPct": 0.06
+        "name": "PC",
+        "visits": 198694,
+        "leads": 647,
+        "crPct": 0.33
       },
       {
         "name": "Tablets",
-        "visits": 1276,
-        "leads": 2,
-        "crPct": 0.16
+        "visits": 5952,
+        "leads": 16,
+        "crPct": 0.27
       }
     ]
   },
   "robotTraffic": {
-    "sites": 6,
+    "sites": 12,
     "excludedStrict": 2,
-    "dateFrom": "2025-12-08",
-    "dateTo": "2026-12-06",
+    "dateFrom": "2025-12-15",
+    "dateTo": "2026-12-13",
     "recent": {
       "weeks": 13,
-      "from": "2026-09-07",
-      "visits": 237450,
-      "robots": 15700,
-      "robotPct": 6.6,
-      "medianSitePct": 7.8,
+      "from": "2026-09-14",
+      "visits": 398829,
+      "robots": 33570,
+      "robotPct": 8.4,
+      "medianSitePct": 7.2,
       "channels": [
         {
           "key": "direct",
           "label": "Прямые заходы",
-          "visits": 66681,
-          "robots": 14049,
-          "robotPct": 21.1,
-          "medianSitePct": 16.1
+          "visits": 107686,
+          "robots": 29327,
+          "robotPct": 27.2,
+          "medianSitePct": 20.8
+        },
+        {
+          "key": "referral",
+          "label": "Переходы с сайтов",
+          "visits": 12920,
+          "robots": 951,
+          "robotPct": 7.4,
+          "medianSitePct": 11.5
         },
         {
           "key": "organic",
           "label": "Поиск",
-          "visits": 101939,
-          "robots": 1507,
-          "robotPct": 1.5,
-          "medianSitePct": 1.6
+          "visits": 148835,
+          "robots": 2315,
+          "robotPct": 1.6,
+          "medianSitePct": 1.5
         },
         {
           "key": "internal",
           "label": "Внутренние переходы",
-          "visits": 68830,
-          "robots": 144,
-          "robotPct": 0.2,
+          "visits": 79155,
+          "robots": 697,
+          "robotPct": 0.9,
           "medianSitePct": 1.2
+        },
+        {
+          "key": "ad",
+          "label": "Реклама",
+          "visits": 50233,
+          "robots": 280,
+          "robotPct": 0.6,
+          "medianSitePct": 0.5
         }
       ]
     },
     "weekly": [
       {
-        "week": "2025-12-08",
-        "robotPct": null,
-        "organic": null,
-        "ad": null,
-        "direct": null
-      },
-      {
         "week": "2025-12-15",
-        "robotPct": null,
-        "organic": null,
-        "ad": null,
-        "direct": null
+        "robotPct": 1.9,
+        "organic": 1.1,
+        "ad": 0.2,
+        "direct": 4.4
       },
       {
         "week": "2025-12-22",
-        "robotPct": 0.9,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 2.8
+        "robotPct": 2.1,
+        "organic": 1,
+        "ad": 0.3,
+        "direct": 6.1
       },
       {
         "week": "2025-12-29",
-        "robotPct": 0.8,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 2.6
+        "robotPct": 2.4,
+        "organic": 1.3,
+        "ad": 0.3,
+        "direct": 6.8
       },
       {
         "week": "2026-01-05",
-        "robotPct": 23.5,
-        "organic": 0.4,
-        "ad": null,
-        "direct": 52.9
+        "robotPct": 20.2,
+        "organic": 1.5,
+        "ad": 0.4,
+        "direct": 52.5
       },
       {
         "week": "2026-01-12",
-        "robotPct": 2.3,
-        "organic": 0.6,
-        "ad": null,
-        "direct": 6.7
+        "robotPct": 3.3,
+        "organic": 1.8,
+        "ad": 0.7,
+        "direct": 9.3
       },
       {
         "week": "2026-01-19",
-        "robotPct": 1.3,
-        "organic": 0.5,
-        "ad": null,
-        "direct": 3.9
+        "robotPct": 4.1,
+        "organic": 1.6,
+        "ad": 0.5,
+        "direct": 13.1
       },
       {
         "week": "2026-01-26",
-        "robotPct": 5.4,
-        "organic": 0.6,
-        "ad": null,
-        "direct": 16.6
+        "robotPct": 6.8,
+        "organic": 1.6,
+        "ad": 0.7,
+        "direct": 22.1
       },
       {
         "week": "2026-02-02",
-        "robotPct": 5.3,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 16.7
+        "robotPct": 7.2,
+        "organic": 1.7,
+        "ad": 0.8,
+        "direct": 23.1
       },
       {
         "week": "2026-02-09",
-        "robotPct": 3.7,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 12
+        "robotPct": 5,
+        "organic": 1.6,
+        "ad": 1.4,
+        "direct": 15.9
       },
       {
         "week": "2026-02-16",
-        "robotPct": 6.4,
-        "organic": 0.5,
-        "ad": null,
-        "direct": 19.3
+        "robotPct": 8.9,
+        "organic": 1.9,
+        "ad": 0.5,
+        "direct": 28.4
       },
       {
         "week": "2026-02-23",
-        "robotPct": 4.9,
-        "organic": 0.4,
-        "ad": null,
-        "direct": 15.1
+        "robotPct": 5.7,
+        "organic": 2.5,
+        "ad": 0.8,
+        "direct": 16.1
       },
       {
         "week": "2026-03-02",
-        "robotPct": 6.5,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 18.6
+        "robotPct": 6.1,
+        "organic": 1.9,
+        "ad": 0.8,
+        "direct": 18.5
       },
       {
         "week": "2026-03-09",
         "robotPct": 5.5,
-        "organic": 0.5,
-        "ad": null,
-        "direct": 15.4
-      },
-      {
-        "week": "2026-03-16",
-        "robotPct": 7.1,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 19.9
-      },
-      {
-        "week": "2026-03-23",
-        "robotPct": 5.1,
-        "organic": 0.3,
-        "ad": null,
-        "direct": 15
-      },
-      {
-        "week": "2026-03-30",
-        "robotPct": 6.3,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 17.4
-      },
-      {
-        "week": "2026-04-06",
-        "robotPct": 3.7,
-        "organic": 0.6,
-        "ad": null,
-        "direct": 10.7
-      },
-      {
-        "week": "2026-04-13",
-        "robotPct": 3,
-        "organic": 0.5,
-        "ad": null,
-        "direct": 8.8
-      },
-      {
-        "week": "2026-04-20",
-        "robotPct": 3.6,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 10.4
-      },
-      {
-        "week": "2026-04-27",
-        "robotPct": 3,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 9
-      },
-      {
-        "week": "2026-05-04",
-        "robotPct": 1.9,
-        "organic": 0.6,
-        "ad": null,
-        "direct": 5.5
-      },
-      {
-        "week": "2026-05-11",
-        "robotPct": 6.1,
-        "organic": 0.7,
-        "ad": null,
+        "organic": 1.7,
+        "ad": 0.8,
         "direct": 17.3
       },
       {
+        "week": "2026-03-16",
+        "robotPct": 6,
+        "organic": 1.5,
+        "ad": 0.4,
+        "direct": 20.9
+      },
+      {
+        "week": "2026-03-23",
+        "robotPct": 5.2,
+        "organic": 1.8,
+        "ad": 0.8,
+        "direct": 18.3
+      },
+      {
+        "week": "2026-03-30",
+        "robotPct": 7.7,
+        "organic": 2.2,
+        "ad": 0.6,
+        "direct": 20.8
+      },
+      {
+        "week": "2026-04-06",
+        "robotPct": 6.6,
+        "organic": 2,
+        "ad": 0.6,
+        "direct": 15.6
+      },
+      {
+        "week": "2026-04-13",
+        "robotPct": 3.9,
+        "organic": 2.2,
+        "ad": 0.6,
+        "direct": 9.7
+      },
+      {
+        "week": "2026-04-20",
+        "robotPct": 4.8,
+        "organic": 2.2,
+        "ad": 1.8,
+        "direct": 13.7
+      },
+      {
+        "week": "2026-04-27",
+        "robotPct": 4,
+        "organic": 2.3,
+        "ad": 1.1,
+        "direct": 9.6
+      },
+      {
+        "week": "2026-05-04",
+        "robotPct": 4.2,
+        "organic": 2.3,
+        "ad": 0.6,
+        "direct": 9.7
+      },
+      {
+        "week": "2026-05-11",
+        "robotPct": 7.9,
+        "organic": 2.3,
+        "ad": 1.9,
+        "direct": 22.1
+      },
+      {
         "week": "2026-05-18",
-        "robotPct": 8.5,
-        "organic": 0.7,
-        "ad": null,
-        "direct": 24.3
+        "robotPct": 6.9,
+        "organic": 1.5,
+        "ad": 0.3,
+        "direct": 22.8
       },
       {
         "week": "2026-05-25",
-        "robotPct": 2.9,
-        "organic": 1.4,
-        "ad": null,
-        "direct": 7.9
+        "robotPct": 3.8,
+        "organic": 1.9,
+        "ad": 0.1,
+        "direct": 11.1
       },
       {
         "week": "2026-06-01",
-        "robotPct": 3.1,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 8.9
+        "robotPct": 3.9,
+        "organic": 1.9,
+        "ad": 0.2,
+        "direct": 12.1
       },
       {
         "week": "2026-06-08",
-        "robotPct": 2.4,
-        "organic": 1.4,
-        "ad": null,
-        "direct": 6.1
+        "robotPct": 3.7,
+        "organic": 2,
+        "ad": 0.2,
+        "direct": 10
       },
       {
         "week": "2026-06-15",
-        "robotPct": 1.5,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 3.9
+        "robotPct": 3.3,
+        "organic": 2,
+        "ad": 0.1,
+        "direct": 7.7
       },
       {
         "week": "2026-06-22",
-        "robotPct": 3,
-        "organic": 1,
-        "ad": null,
-        "direct": 8.7
+        "robotPct": 5.1,
+        "organic": 1.6,
+        "ad": 0.2,
+        "direct": 14.6
       },
       {
         "week": "2026-06-29",
-        "robotPct": 2.4,
-        "organic": 1,
-        "ad": null,
-        "direct": 6.4
+        "robotPct": 5.3,
+        "organic": 1.6,
+        "ad": 0.3,
+        "direct": 16.2
       },
       {
         "week": "2026-07-06",
-        "robotPct": 2.2,
-        "organic": 0.9,
-        "ad": null,
-        "direct": 5.9
-      },
-      {
-        "week": "2026-07-13",
-        "robotPct": 2.3,
-        "organic": 0.9,
-        "ad": null,
-        "direct": 6.3
-      },
-      {
-        "week": "2026-07-20",
-        "robotPct": 1.4,
-        "organic": 0.4,
-        "ad": null,
-        "direct": 4.2
-      },
-      {
-        "week": "2026-07-27",
-        "robotPct": 3.4,
-        "organic": 1.1,
-        "ad": null,
-        "direct": 9.3
-      },
-      {
-        "week": "2026-08-03",
-        "robotPct": 3.3,
-        "organic": 0.8,
-        "ad": null,
-        "direct": 9.2
-      },
-      {
-        "week": "2026-08-10",
-        "robotPct": 3.7,
-        "organic": 1.3,
-        "ad": null,
-        "direct": 11.2
-      },
-      {
-        "week": "2026-08-17",
-        "robotPct": 3.3,
-        "organic": 1.2,
-        "ad": null,
-        "direct": 8.8
-      },
-      {
-        "week": "2026-08-24",
-        "robotPct": 2.8,
-        "organic": 1.5,
-        "ad": null,
-        "direct": 8.2
-      },
-      {
-        "week": "2026-08-31",
-        "robotPct": 2.1,
-        "organic": 1,
-        "ad": null,
-        "direct": 6.5
-      },
-      {
-        "week": "2026-09-07",
-        "robotPct": 3.7,
-        "organic": 1.2,
-        "ad": null,
+        "robotPct": 4.6,
+        "organic": 1.9,
+        "ad": 0.3,
         "direct": 12.6
       },
       {
+        "week": "2026-07-13",
+        "robotPct": 4.1,
+        "organic": 2.1,
+        "ad": 0.5,
+        "direct": 11.2
+      },
+      {
+        "week": "2026-07-20",
+        "robotPct": 3.9,
+        "organic": 1.7,
+        "ad": 0.5,
+        "direct": 11.2
+      },
+      {
+        "week": "2026-07-27",
+        "robotPct": 5.5,
+        "organic": 2.4,
+        "ad": 0.3,
+        "direct": 16
+      },
+      {
+        "week": "2026-08-03",
+        "robotPct": 6.3,
+        "organic": 1.6,
+        "ad": 0.2,
+        "direct": 18.5
+      },
+      {
+        "week": "2026-08-10",
+        "robotPct": 6,
+        "organic": 1.5,
+        "ad": 0,
+        "direct": 19
+      },
+      {
+        "week": "2026-08-17",
+        "robotPct": 5.2,
+        "organic": 1.4,
+        "ad": 0,
+        "direct": 16.2
+      },
+      {
+        "week": "2026-08-24",
+        "robotPct": 4.6,
+        "organic": 1.8,
+        "ad": 0.1,
+        "direct": 14.8
+      },
+      {
+        "week": "2026-08-31",
+        "robotPct": 4.1,
+        "organic": 1.3,
+        "ad": 0.1,
+        "direct": 13.1
+      },
+      {
+        "week": "2026-09-07",
+        "robotPct": 4.8,
+        "organic": 1.5,
+        "ad": 0.1,
+        "direct": 16.6
+      },
+      {
         "week": "2026-09-14",
-        "robotPct": 2.8,
-        "organic": 0.9,
-        "ad": null,
-        "direct": 9.8
+        "robotPct": 4.5,
+        "organic": 1.4,
+        "ad": 0.2,
+        "direct": 15.9
       },
       {
         "week": "2026-09-21",
-        "robotPct": 3.7,
-        "organic": 1.6,
-        "ad": null,
-        "direct": 11.7
+        "robotPct": 5.5,
+        "organic": 1.8,
+        "ad": 0.2,
+        "direct": 18.5
       },
       {
         "week": "2026-09-28",
-        "robotPct": 2.7,
-        "organic": 1.6,
-        "ad": null,
-        "direct": 7.9
+        "robotPct": 4.5,
+        "organic": 1.8,
+        "ad": 0.5,
+        "direct": 13.8
       },
       {
         "week": "2026-10-05",
-        "robotPct": 2.1,
-        "organic": 1.2,
-        "ad": null,
-        "direct": 6.2
+        "robotPct": 3.9,
+        "organic": 1.6,
+        "ad": 0.2,
+        "direct": 12.1
       },
       {
         "week": "2026-10-12",
-        "robotPct": 0.7,
-        "organic": 0.7,
-        "ad": null,
-        "direct": 1.6
+        "robotPct": 1.4,
+        "organic": 0.6,
+        "ad": 0.1,
+        "direct": 4.5
       },
       {
         "week": "2026-10-19",
-        "robotPct": 1.7,
+        "robotPct": 2.5,
         "organic": 1.2,
-        "ad": null,
-        "direct": 4.4
+        "ad": 0.7,
+        "direct": 7.3
       },
       {
         "week": "2026-10-26",
-        "robotPct": 7.7,
-        "organic": 1.7,
-        "ad": null,
-        "direct": 22.7
+        "robotPct": 6.2,
+        "organic": 1.5,
+        "ad": 0.2,
+        "direct": 19.9
       },
       {
         "week": "2026-11-02",
-        "robotPct": 10,
-        "organic": 1,
-        "ad": null,
-        "direct": 32.2
+        "robotPct": 8.9,
+        "organic": 1.1,
+        "ad": 0.6,
+        "direct": 26.9
       },
       {
         "week": "2026-11-09",
-        "robotPct": 12.5,
-        "organic": 2,
-        "ad": null,
-        "direct": 34.7
+        "robotPct": 15.4,
+        "organic": 1.7,
+        "ad": 0.4,
+        "direct": 42.1
       },
       {
         "week": "2026-11-16",
-        "robotPct": 12.4,
-        "organic": 1.7,
-        "ad": null,
-        "direct": 34.5
+        "robotPct": 10.5,
+        "organic": 1.9,
+        "ad": 0.6,
+        "direct": 30.8
       },
       {
         "week": "2026-11-23",
-        "robotPct": 12.7,
-        "organic": 1.9,
-        "ad": null,
-        "direct": 34.6
+        "robotPct": 10.5,
+        "organic": 2,
+        "ad": 0.9,
+        "direct": 30.3
       },
       {
         "week": "2026-11-30",
-        "robotPct": 12.6,
+        "robotPct": 9.4,
         "organic": 2.7,
-        "ad": null,
-        "direct": 34.9
+        "ad": 0.2,
+        "direct": 31.3
+      },
+      {
+        "week": "2026-12-07",
+        "robotPct": 20.5,
+        "organic": 1.2,
+        "ad": 1.3,
+        "direct": 57.1
       }
     ]
   },
